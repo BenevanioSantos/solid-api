@@ -1,0 +1,15 @@
+node_modules
+package-lock.json
+build
+.env
+/src/generated/prisma
+/.env.local
+/.next
+.DS_Store
+.vscode
+.idea
+/tests/e2e/reports
+/tests/e2e/videos
+/tests/e2e/screenshots
+docker-compose.override.yml
+docker-compose.yml
